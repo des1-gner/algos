@@ -1,0 +1,171 @@
+Terms in this set (62)
+Another name for ADT set?
+Unordered list
+Define 'algorithm'?
+A sequence of unambiguous steps or instructions for solving a problem
+Define 'abstract data types'?
+Abstract data types are mathematical models of a set of data values or information that share similar behaviour or qualities and that can be specified and identified independent of specific implementations.
+What is a 'data structure'?
+An implementation of an abstract data type
+Are 'sets' ordered or unordered?
+Unordered
+Define 'set'
+A collection of unique objects (aka members, or elements)
+What are some typical operations of sets?
+add, remove, search
+What would a set be if it supports duplicate elements?
+Bag or Multiset
+Define 'sequence'
+Collection of ordered elements which may repeat
+Synonym for 'sequence'?
+List
+Typical operations for 'sequence'
+Add, remove, search
+Define 'stack'
+Collection with two defining operations; push, and pop.
+In a 'stack' what does 'push' do?
+Add an element to the top of the stack
+In a 'stack' what does 'pop' do?
+Remove an element from the top of the stack
+Define 'queue'
+Collection with two defining operations; enqueue and dequeue
+In a 'queue' what does 'enqueue' do?
+Add an element to the back of the queue
+In a 'queue' what does ' dequeue' do?
+Remove and element from the front of the 'queue'
+Define 'priority queue'
+A simple queue that associates a priority with each element.
+In a 'priority queue', is 'enqueue' the same as in a simple queue? If not, what's different?
+Yes. The enqueue function is the same where an element is added to the back of the queue
+In a 'priority queue', is 'dequeue' the same as in a simple queue? If not, what's different?
+No. The element with the highest priority is removed from the 'queue' first.
+Define 'dictionary'
+A collection of (key, value) pairs, where a key can only appear once.
+What is another name for 'dictionary'?
+Map
+Define 'graph'
+A two set ADT, with a finite set of vertices {V}, and edges {E}, which represent the connections between vertices.
+What makes a graph 'undirected'?
+If the edges do not have a direction. I.e. all of the pairs of vertices in E are unordered.
+What makes a graph 'ordered'?
+If all the edges have a direction. I.e. all of the pairs of vertices in E have an imposed order.
+What are two other ways to represent a graph without drawing it?
+Adjacency matrix or adjacency list
+How does a 'weighted graph' differ from a standard graph?
+Weighted graph has an associated weight for each edge
+Define 'tree'
+An acyclic graph
+Define 'data structure'
+A specialised format for organising and storing data. Can implement many types of ADT
+Complete these characteristics of an 'array':
+• Collection of elements usually stored in a _____________ manner,
+accessed by indices.
+• ______ _______ access.
+• Resizing can be ______ (may require copying), hence often need to
+estimate size of array beforehand.
+Continuous
+Fast, random
+Costly
+Explain a 'linked list' and it's functions
+A list of nodes, where one node points to the next node.
+There is a head pointer that points to the start of the list.
+Some times, there is a tail pointer that points to the end of the list.
+What are some properties of a linked list?
+Fast insertion
+Search can be slow
+What would the steps be to insert node C between ...->Q->D->.....?
+1) Traverse to node Q
+2) Point C to D
+3) Point Q to C
+End up with ...->Q->C->D->...
+What elements would be left from an empty stack with the following operations?
+push(a), push(b), pop, push(c), push(d), pop
+c,d
+(Where 'c' is above 'd')
+Define the 'input size' of a problem?
+The number of times an algorithm needs to execute to complete
+What are the basics in estimating the running time of an algorithm?
+1) Determine the operation required
+2) Determine how long to run them
+3) Determine how many times they are executed
+Define the 'basic operation' of a problem
+Operation(s) that contribute most toward the total running time.
+What are some examples of 'basic operations'?
+Compare, add. multiply, divide, or assign
+Define 'input size' of a problem
+A characteristic of the problem, to estimate running time in terms of the problem, and not absolute terms
+What would the 'basic operation' be in:
+"Iterating through an array, of size n, to print its contents"
+printing
+What would the 'input size' be in:
+"Iterating through an array, of size n, to print its contents"
+n
+What would the 'basic operation' be in:
+"Comparing between all pairs of points to find closest pair (n number of points)."
+Comparing
+What would the 'input size' be in:
+"Comparing between all pairs of points to find closest pair (n number of points)."
+n
+With the basic operation and input size of a problem, what formula denotes estimated run time of an algorithm?
+t(n) ≈ Cop x C(n)
+Running time is approximate time to execute a basic operation × basic operations
+What do the variables in this formula represent?
+t(n) ≈ Cop x C(n)
+• t(n) is the running time.
+• n is the input size.
+• Cop is the execution time for a basic operation.
+• C(n) is the number of times the basic operation is executed.
+Define 'worst case' in terms of runtime complexity
+Given input of n items. the maximum running time for any input
+Define 'best case' in terms of runtime complexity
+Given input of n items. the minimum running time for any input
+Define 'average case' in terms of runtime complexity
+Average performance across all inputs
+How can we compare the running time (time complexity) of algorithms?
+Group them into equivalence classes with respect to the input size
+What is the informal definition of Big-O?
+t(n) ∈ O(g(n)) means g(n) is a function that, as n increases, provides an upper bound for t(n).
+What is the formal definition of Big-O?
+t(n) ∈ O(g(n)), if g(n) is a function and c × g(n) is an upper bound on t(n) for some c > 0 and for "large" n.
+List these seven common equivalence classes of Big-O
+• __________ - O(1)
+• __________ - O(log n)
+• __________ - O(n)
+• __________- O(n log n)
+• __________ - O(n2 )
+• __________ - O(2n )
+• __________ - O(n!)
+Constant - O(1) : Access array element
+• Logarithmic - O(log n) : Binary search
+• Linear - O(n) : Link list search
+• Linearithmic (Supralinear) - O(n log n) : Merge Sorting
+• Quadratic - O(n2 ) : Selection Sorting
+• Exponential - O(2n ) : Generating all subsets
+• Factorial - O(n!) : Generating all permutations
+What steps can you take to deduce the Big-O of an algorithm?
+1) Do not include constants (e.g., omit '-6' in 0.01n − 6 to become 0.01n).
+2) Omit all the lower order terms (e.g., n 3 + n 2 + n, we simplify to n3 ).
+3) Omit the coefficient of the highest-order term (e.g., 0.01n becomes n).
+What is the notation to denote lower bound?
+Ω(n)
+What is the informal definition of lower bound?
+t(n) ∈ Ω(g(n)) means g(n) is a function that, as n increases, is a lower bound of t(n)
+What is the formal definition of lower bound?
+t(n) ∈ O(g(n)), if g(n) is a function and c × g(n) is a lower bound on t(n) for some c > 0 and for "large" n.
+What is the informal definition of exact bound?
+t(n) ∈ Θ(g(n)) means g(n) is a function that, as n increases, is both a upper and lower bound of t(n)
+What is the formal definition of exact bound?
+t(n) ∈ O(g(n)), if g(n) is a function and c1 × g(n) is an
+upper bound on t(n) and c2 × g(n) is an lower bound on t(n), for some c1 > 0 and c2 > 0 and for "large" n
+What is the "lower bound" used to describe?
+Theoretical limits of whole classes of algorithms.
+What are the four steps in determining the bounds on the order of growth of a non-recursive algorithm?
+1) Determine what is used to measure the input size
+2) Identify the basic operation
+3) Determine the number of basic operation executions in terms of the input size.
+4) Determine an equivalence class g(n) that binds t(n).
+What are the three steps in creating a recursion function?
+1) Problem must get smaller each time
+2) Need to define base case to know when problem is solved
+3) Each case is handled correctly
+
